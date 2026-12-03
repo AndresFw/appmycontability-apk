@@ -1,0 +1,10 @@
+{
+  "versionCode": 2013,
+  "versionName": "1.0.13",
+  "notas": "Documentacion: informe de auditoria y modulos nuevos",
+  "apks": {
+    "arm64-v8a": "https://raw.githubusercontent.com/AndresFw/appmycontability-apk/main/caja-banco-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/AndresFw/appmycontability-apk/main/caja-banco-armeabi-v7a.apk",
+    "x86_64": "https://raw.githubusercontent.com/AndresFw/appmycontability-apk/main/caja-banco-x86_64.apk"
+  }
+}
